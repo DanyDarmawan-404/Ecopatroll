@@ -1,0 +1,59 @@
+name: ecopatrol
+description: EcoPatrol - Aplikasi Pemantauan Lingkungan & Sampah Liar
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.4.10
+
+  # Local storage
+  shared_preferences: ^2.2.3
+
+  # SQLite database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.2
+
+  # Image picker
+  image_picker: ^1.0.7
+
+  # Geolocation
+  geolocator: ^10.1.0
+
+  # iOS style icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lints
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Example for assets (uncomment if needed)
+  # assets:
+  #   - assets/images/
+
+  # Example for custom fonts (uncomment if needed)
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
